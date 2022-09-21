@@ -10,3 +10,6 @@ React's primary goal is to minimize the bugs that occur when developers are buil
 
 ## JavaScript Integration
 React utilizes features of modern JavaScript for many of its patterns. Its biggest departure from JavaScript comes with the use of [JSX](https://reactjs.org/docs/introducing-jsx.html) syntax. JSX extends JavaScript's syntax so that HTML-like code can live alongside it.
+
+## React with Github
+*RESEARCH NEEDED*
