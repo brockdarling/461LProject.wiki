@@ -22,6 +22,9 @@ After choosing your Cloud Provider, MongoDB has 3 options for the Shared Cluster
 ### Security QuickStart<br>
 After the initial setup of your cluster, MongoDB now asks to set up permissions to access the database. You can choose to access by either username/password combination or by a certificate. You are also prompted to use an IP address to determine login credentials, but MongoDB will automatically fill in that information by clicking the "Use my current IP address" button.<br>
 
+##After Setup <br>
+After setting up your cluster, it is quite simple to keep tabs on all of your data. On top of that, you can immediatly connect existing projects from MongoDB Shell, VSCode, or using MongoDB built-in GUI's. Past that, Mongo seems to keep track of almost everything for you: how many accesses there are, the types of data being fed, API calls, etc.
+
 ## MongoDB Dedicated Cluster Description <br>
 There are listed two different kinds of Dedicated Clusters; one for high-traffic applications, and one for low-traffic applications. <br>
 
