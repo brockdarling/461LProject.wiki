@@ -13,3 +13,4 @@ React utilizes features of modern JavaScript for many of its patterns. Its bigge
 
 ## React with Github
 *RESEARCH NEEDED*
+[Tutorial](https://www.pluralsight.com/guides/setting-up-a-react-project-from-github)
