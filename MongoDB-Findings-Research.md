@@ -1,7 +1,7 @@
 ### **MongoDB Basics** <br>
-# MongoDB is, in a barebones explanation, a cloud-based cluster server site. Upon signing up for an account, you can choose to pay for a subscription (relatively cheap ones at that) or sign up for free. Our team explored the free option. <br>
+ MongoDB is, in a barebones explanation, a cloud-based cluster server site. Upon signing up for an account, you can choose to pay for a subscription (relatively cheap ones at that) or sign up for free. Our team explored the free option. <br>
 
-# The free option is the title "Shared", which allows you to create a public cluster that needs to be hosted on a running computer. Here is a brief description from the MongoDB site about the usage of shared clusters. <br>
+ The free option is the title "Shared", which allows you to create a public cluster that needs to be hosted on a running computer. Here is a brief description from the MongoDB site about the usage of shared clusters. <br>
 
 ## MongoDB Shared Cluster Description <br>
 "Use Shared clusters as economical clusters for getting started with MongoDB and for low-throughput applications. These clusters deploy to a shared environment with access to a subset of Atlas features." <br>
