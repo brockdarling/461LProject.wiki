@@ -15,7 +15,7 @@ MongoDB allows you to choose between dozens of different programming languages a
 # The Cloud Server <br>
 MongoDB has 3 different options for hosting your database: AWS, Google Cloud, and Azure. All are viable options, each with its own dedicated server locations. The best course of action for any team is to choose the provider with the most local dedicated server for ease of access to the information. <br>
 
-#Cluster Tiers<br>
+# Cluster Tiers<br>
 
 After choosing your Cloud Provider, MongoDB has 3 options for the Shared Cluster tier: MO, M2, M5. M0 is the only free option, offering 512MB of storage, while M2 provides 2GB and M5 provides 5GB. <br>
 
